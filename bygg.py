@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse, re, subprocess, sys, tempfile, zipfile
 from prosjekt import ROOT, DATA, NAME, TARGET, check, sha, load_patch, process, expand, validate
 
-files=['prosjekt.py','patch.json','LESMEG.txt','LICENSE','LICENSES/MIT.txt','LICENSES/CC0-1.0.txt']
+files=['prosjekt.py','patch.json','LESMEG.txt','LICENSE']
 parser=argparse.ArgumentParser()
 parser.add_argument('mal',type=Path)
 args=parser.parse_args()

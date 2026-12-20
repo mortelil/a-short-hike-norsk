@@ -14,4 +14,4 @@ python3 bygg.py "/sti/til/A Short Hike/AShortHike_Data/_LANG_Custom.yarn_lines.c
 
 Verktøyet kontrollerer kildehash, ID-er, UTF-8, markører, linjeskift og norske tegn. Lange linjer gir varsel til manuell gjennomgang. Det prøver installasjon og avinstallasjon i en midlertidig mappe, også med feil versjon og endret fil. Se dist/ for ZIP og SHA256SUMS.txt. Prøv deretter i spillet etter README og sjekk teksten i sammenheng.
 
-Hold originalmalen utenfor repoet. Bare godkjente filtyper og prosjektnavn slipper gjennom .gitignore. Kontroller alltid differansen. Ved innsending må du ha rett til å dele bidraget og godta MIT for egen kode og CC0 for egne tekstbidrag som beskrevet i LICENSE. Ikke legg ved originaldialog.
+Hold originalmalen utenfor repoet. Bare godkjente filtyper og prosjektnavn slipper gjennom .gitignore. Kontroller alltid differansen. Send bare bidrag som prosjektet kan bruke, redigere og publisere. Ikke legg ved originaldialog.

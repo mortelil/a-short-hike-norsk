@@ -1,6 +1,6 @@
 # A Short Hike på bokmål
 
-For Linux og Steam-bygg 20289045. Du trenger Python 3.10 eller nyere uten tilleggspakker. Lukk spillet, pakk ut hele a-short-hike-norsk-v0.1.0.zip i en egen mappe og åpne en terminal der. Behold mappa til du har avinstallert patchen.
+For Steam-bygg 20289045. Du trenger Python 3.10 eller nyere uten tilleggspakker. Lukk spillet, pakk ut hele a-short-hike-norsk-v0.1.0.zip i en egen mappe og åpne en terminal der. Behold mappa til du har avinstallert patchen.
 
 ## Installer
 
@@ -10,10 +10,4 @@ Verktøyet kontrollerer SHA-256 for språkmalen _LANG_Custom.yarn_lines.csv og s
 
 ## Avinstaller
 
-Lukk spillet og kjør `python3 prosjekt.py avinstaller`. Oppgi samme `--spill` som ved installasjon hvis du brukte det. Verktøyet kontrollerer den norske fila og sikkerhetskopien før det fjerner begge og sin egen statusmappe. En endret norsk fil beholdes. Ta vare på egne endringer og gjenopprett den installerte norske fila før du prøver igjen. Avinstaller før bytte til ny patch.
-
-## Spilltest gjenstår
-
-Kontroller språkvalg etter omstart, æøå og ÆØÅ, linjebryting på skilt og i dialog, knappeikoner, valg, gjenstandsfunn, fiskefangst, menyer og lagringsplasser. Sjekk også at spillet starter uten norsk etter avinstallasjon.
-
-Forhåndsutgave v0.1.0. Windows er uprøvd. Se installasjon og feilhjelp på https://github.com/mortelil/a-short-hike-norsk
+Lukk spillet og kjør `python3 prosjekt.py avinstaller`. Oppgi samme `--spill` som ved installasjon hvis du brukte det. Verktøyet kontrollerer den norske fila og sikkerhetskopien før det fjerner begge og sin egen statusmappe. En endret norsk fil beholdes. Ta vare på egne endringer og gjenopprett den installerte norske fila før du prøver igjen.
