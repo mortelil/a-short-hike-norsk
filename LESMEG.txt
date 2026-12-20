@@ -1,13 +1,44 @@
-# A Short Hike på bokmål
+A Short Hike på norsk bokmål – v0.2.0
 
-For Steam-bygg 20289045. Du trenger Python 3.10 eller nyere uten tilleggspakker. Lukk spillet, pakk ut hele a-short-hike-norsk-v0.1.0.zip i en egen mappe og åpne en terminal der. Behold mappa til du har avinstallert patchen.
+Bygd fra språkmalen i Steam-bygg 20289045. Du trenger bare spillet og
+LANG_Norsk.yarn_lines.csv. Python og andre tilleggsprogrammer er ikke nødvendig.
 
-## Installer
+INSTALLER
 
-Kjør `python3 prosjekt.py installer`. Velg Norsk i språkmenyen. Hvis spillet ligger i et annet Steam-bibliotek, bruk `python3 prosjekt.py installer --spill "/sti/til/A Short Hike"`.
+1. Lukk spillet. I Steam: høyreklikk A Short Hike → Administrer →
+   Bla gjennom lokale filer.
+2. Åpne mappa AShortHike_Data i spillmappa.
+3. Pakk ut ZIP-fila og kopier LANG_Norsk.yarn_lines.csv til AShortHike_Data.
+   Har du lastet ned CSV-fila direkte, kopierer du bare denne.
+   Ikke åpne og lagre fila i Excel eller endre filnavnet.
+4. Start spillet og velg Languages → Norsk i innstillingene.
 
-Verktøyet kontrollerer SHA-256 for språkmalen _LANG_Custom.yarn_lines.csv og stopper ved avvik. Det tar en sikkerhetskopi i AShortHike_Data/.norsk-patch/original.csv og legger til AShortHike_Data/LANG_Norsk.yarn_lines.csv. Originalmalen og andre språkfiler forblir urørt. En eksisterende norsk fil blir aldri overskrevet.
+Dette er fremgangsmåten for Windows og Linux/Steam Deck når spillmappa
+inneholder AShortHike_Data. Andre spillutgaver er ikke kontrollert.
+Automatiske filkontroller er gjennomført; visuell spilltest gjenstår.
 
-## Avinstaller
+OPPDATER, OGSÅ FRA v0.1.0
 
-Lukk spillet og kjør `python3 prosjekt.py avinstaller`. Oppgi samme `--spill` som ved installasjon hvis du brukte det. Verktøyet kontrollerer den norske fila og sikkerhetskopien før det fjerner begge og sin egen statusmappe. En endret norsk fil beholdes. Ta vare på egne endringer og gjenopprett den installerte norske fila før du prøver igjen.
+Lukk spillet. Hvis du selv har redigert den gamle norske språkfila, ta en
+kopi av den først. Erstatt bare LANG_Norsk.yarn_lines.csv med den nye fila.
+Du trenger ikke kjøre det gamle Python-verktøyet.
+
+v0.1.0 kan ha etterlatt AShortHike_Data/.norsk-patch. Den brukes ikke av
+spillet eller den nye pakken og kan ligge urørt. Ikke bruk den gamle
+installatøren til å avinstallere en senere språkfil.
+
+AVINSTALLER
+
+Velg gjerne engelsk i spillet først, og lukk deretter spillet. Slett bare
+AShortHike_Data/LANG_Norsk.yarn_lines.csv. Originalmalen, andre språkfiler
+og lagrede spill skal ikke slettes eller endres.
+
+FEILSØKING
+
+Mangler Norsk? Sjekk at fila ligger direkte i AShortHike_Data, ikke i en
+undermappe, og at navnet er LANG_Norsk.yarn_lines.csv (ikke .csv.txt).
+Start spillet på nytt etter kopiering. Ved problemer etter en spilloppdatering,
+se etter en nyere oversettelse. Manuell kopiering kontrollerer ikke spillversjonen.
+
+Last ned og meld feil:
+https://github.com/mortelil/a-short-hike-norsk

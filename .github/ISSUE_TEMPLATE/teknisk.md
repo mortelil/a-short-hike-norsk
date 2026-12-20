@@ -2,7 +2,7 @@
 name: Teknisk feil
 about: Installasjon, visning eller fjerning
 ---
-Spillbygg, oversettelsesversjon, operativsystem og Python-versjon:
+Spillbygg, oversettelsesversjon, operativsystem:
 
 Steg for å gjenskape feilen og sted i spillet:
 

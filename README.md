@@ -1,19 +1,25 @@
 # A Short Hike på norsk
 
-**[Last ned norsk bokmål (ZIP)](https://github.com/mortelil/a-short-hike-norsk/releases/download/v0.1.0/a-short-hike-norsk-v0.1.0.zip)** · [Installasjonsveiledning](LESMEG.txt) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
+**[Last ned norsk språkfil](https://github.com/mortelil/a-short-hike-norsk/releases/download/v0.2.0/LANG_Norsk.yarn_lines.csv)** · [ZIP med veiledning](https://github.com/mortelil/a-short-hike-norsk/releases/download/v0.2.0/a-short-hike-norsk-v0.2.0.zip) · [Installasjonsveiledning](LESMEG.txt) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
 
 Følg stiene på Hawk Peak med norske skilt, samtaler, menyer og fiskedagbok.
 
 **Spillutgave** · Steam · bygg 20289045<br>
-**Du trenger** · Python 3.10 eller nyere.
+**Du trenger** · Bare spillet. Ingen Python eller modlaster.
 
 ![A Short Hike – Samtalen på bilturen til Hawk Peak](skjermbilde.png)
 
 ## Slik kommer du i gang
 
-1. Lukk spillet, pakk ut ZIP-fila og åpne en terminal i den utpakkede mappa.
-2. Kjør `python3 prosjekt.py installer --spill "/sti/til/A Short Hike"` med stien til spillmappa. På Windows bruker du `py -3` i stedet for `python3`.
-3. Start spillet og velg **Languages → Norsk**.
+1. Lukk spillet. I Steam: høyreklikk **A Short Hike → Administrer → Bla gjennom lokale filer**.
+2. Kopier `LANG_Norsk.yarn_lines.csv` til mappa `AShortHike_Data`. Lastet du ned ZIP-pakken, pakk den ut først.
+3. Start spillet og velg **Languages → Norsk** i innstillingene.
+
+**Oppdatering:** Lukk spillet og erstatt bare den gamle norske språkfila. Dette gjelder også fra v0.1.0; du trenger ikke det gamle Python-verktøyet. Ta vare på egne tekstendringer først.
+
+**Avinstallering:** Velg gjerne engelsk først, lukk spillet og slett bare `LANG_Norsk.yarn_lines.csv`.
+
+Veiledningen gjelder Windows og Linux/Steam Deck med `AShortHike_Data` i spillmappa. Pakken er bygd fra Steam-bygg 20289045. Automatiske fil- og pakketester er gjennomført; visuell spilltest gjenstår. Se [veiledningen](LESMEG.txt) ved problemer.
 
 ## Hjelp og bidrag
 
