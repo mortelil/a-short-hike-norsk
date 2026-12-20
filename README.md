@@ -7,7 +7,7 @@ Følg stiene på Hawk Peak med norske skilt, samtaler, menyer og fiskedagbok.
 **Spillutgave** · Steam · bygg 20289045<br>
 **Du trenger** · Bare spillet. Ingen Python eller modlaster.
 
-![A Short Hike – Samtalen på bilturen til Hawk Peak](skjermbilde.png)
+![A Short Hike – norsk samtale ved campingvognene: «telefonnummeret mitt står på baksiden»](skjermbilde.png)
 
 ## Slik kommer du i gang
 
