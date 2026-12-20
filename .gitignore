@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/*.md
+!/LICENSE
+!/LICENSES/
+!/LICENSES/*.txt
+!/LESMEG.txt
+!/patch.json
+!/bygg.py
+!/prosjekt.py
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.md
