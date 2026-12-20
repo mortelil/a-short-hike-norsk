@@ -11,7 +11,7 @@ Følg stiene på Hawk Peak med norske skilt, samtaler, menyer og fiskedagbok.
 
 ## Slik kommer du i gang
 
-1. Lukk spillet. I Steam: høyreklikk **A Short Hike → Administrer → Bla gjennom lokale filer**.
+1. Lukk spillet. I Steam: høyreklikk **A Short Hike → Behandle → Bla igjennom lokale filer**.
 2. Kopier `LANG_Norsk.yarn_lines.csv` til mappa `AShortHike_Data`. Lastet du ned ZIP-pakken, pakk den ut først.
 3. Start spillet og velg **Languages → Norsk** i innstillingene.
 
